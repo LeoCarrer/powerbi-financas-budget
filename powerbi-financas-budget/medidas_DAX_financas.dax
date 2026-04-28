@@ -1,0 +1,223 @@
+// =============================================================
+//  PROJETO PORTFÓLIO POWER BI — FINANÇAS & BUDGET
+//  Medidas DAX comentadas — do básico ao intermediário
+//  Autor: Leonardo Carrer Lemos | Fonte de dados: financas_transacoes.csv
+// =============================================================
+//
+//  COMO USAR ESTE ARQUIVO:
+//  1. Importe os CSVs no Power BI Desktop
+//  2. No modelo, crie uma tabela de medidas chamada [_Medidas]
+//  3. Crie cada medida abaixo em Nova Medida (New Measure)
+//  4. Leia os comentários para entender a lógica de cada uma
+//
+// =============================================================
+
+
+// ─────────────────────────────────────────────────────────────
+//  NÍVEL 1 — BÁSICO: Agregações simples
+//  Conceitos: SUM, COUNT, DISTINCTCOUNT, DIVIDE
+// ─────────────────────────────────────────────────────────────
+
+// Total de Receita
+// SUM soma todos os valores onde o Tipo é "Entrada".
+// CALCULATE muda o contexto de filtro — aqui filtra apenas Entradas.
+Total Receita =
+CALCULATE(
+    SUM(financas_transacoes[Valor]),
+    financas_transacoes[Tipo] = "Entrada"
+)
+
+// Total de Despesa
+// Mesma lógica, agora filtrando "Saída".
+Total Despesa =
+CALCULATE(
+    SUM(financas_transacoes[Valor]),
+    financas_transacoes[Tipo] = "Saída"
+)
+
+// Resultado Líquido (Lucro / Prejuízo)
+// Usa as medidas já criadas acima — boa prática: referenciar medidas, não recalcular.
+Resultado Liquido =
+[Total Receita] - [Total Despesa]
+
+// Quantidade de Transações
+// COUNT conta linhas com valores numéricos. COUNTROWS conta todas as linhas.
+Qtd Transacoes =
+COUNTROWS(financas_transacoes)
+
+// Quantidade de Categorias distintas de Despesa
+// DISTINCTCOUNT conta valores únicos em uma coluna.
+Qtd Categorias Despesa =
+CALCULATE(
+    DISTINCTCOUNT(financas_transacoes[Categoria]),
+    financas_transacoes[Tipo] = "Saída"
+)
+
+// Ticket Médio de Receita
+// DIVIDE é sempre preferível a "/" pois trata divisão por zero retornando BLANK().
+Ticket Medio Receita =
+DIVIDE(
+    [Total Receita],
+    CALCULATE(COUNTROWS(financas_transacoes), financas_transacoes[Tipo] = "Entrada"),
+    0   -- terceiro argumento: valor retornado em caso de divisão por zero
+)
+
+
+// ─────────────────────────────────────────────────────────────
+//  NÍVEL 2 — INTERMEDIÁRIO: CALCULATE + FILTER
+//  Conceitos: CALCULATE com múltiplos filtros, ALL, FILTER
+// ─────────────────────────────────────────────────────────────
+
+// Despesa com Salários
+// CALCULATE aceita múltiplos filtros separados por vírgula (equivale a AND).
+Despesa Salarios =
+CALCULATE(
+    SUM(financas_transacoes[Valor]),
+    financas_transacoes[Tipo] = "Saída",
+    financas_transacoes[Subcategoria] = "Salários"
+)
+
+// Despesa com Marketing
+Despesa Marketing =
+CALCULATE(
+    SUM(financas_transacoes[Valor]),
+    financas_transacoes[Tipo] = "Saída",
+    financas_transacoes[Categoria] = "Marketing"
+)
+
+// % Despesa de Salários sobre Total de Despesas
+// ALL remove filtros da coluna indicada, permitindo calcular o total sem contexto.
+Perc Salarios sobre Despesa =
+DIVIDE(
+    [Despesa Salarios],
+    CALCULATE([Total Despesa], ALL(financas_transacoes[Subcategoria])),
+    0
+)
+
+// Receita do Departamento Comercial
+Receita Comercial =
+CALCULATE(
+    [Total Receita],
+    financas_transacoes[Departamento] = "Comercial"
+)
+
+// Margem Operacional (%)
+// Margem = Resultado / Receita * 100
+Margem Operacional Perc =
+DIVIDE([Resultado Liquido], [Total Receita], 0) * 100
+
+
+// ─────────────────────────────────────────────────────────────
+//  NÍVEL 3 — INTERMEDIÁRIO+: Time Intelligence
+//  Conceitos: DATEADD, SAMEPERIODLASTYEAR, TOTALYTD
+//  ATENÇÃO: estas medidas exigem uma tabela de Datas (Calendário)
+//  no modelo. Crie via: Nova Tabela > dCalendario = CALENDARAUTO()
+// ─────────────────────────────────────────────────────────────
+
+// Receita Mês Anterior
+// DATEADD desloca o contexto de data — aqui volta 1 mês.
+Receita Mes Anterior =
+CALCULATE(
+    [Total Receita],
+    DATEADD(dCalendario[Date], -1, MONTH)
+)
+
+// Crescimento de Receita MoM (Mês a Mês)
+// MoM = (Mês Atual - Mês Anterior) / Mês Anterior
+Crescimento Receita MoM =
+DIVIDE(
+    [Total Receita] - [Receita Mes Anterior],
+    [Receita Mes Anterior],
+    0
+)
+
+// Receita Acumulada no Ano (YTD — Year to Date)
+// TOTALYTD soma da virada do ano até a data atual no contexto.
+Receita YTD =
+TOTALYTD(
+    [Total Receita],
+    dCalendario[Date]
+)
+
+// Despesa Acumulada no Ano (YTD)
+Despesa YTD =
+TOTALYTD(
+    [Total Despesa],
+    dCalendario[Date]
+)
+
+// Resultado YTD
+Resultado YTD =
+[Receita YTD] - [Despesa YTD]
+
+
+// ─────────────────────────────────────────────────────────────
+//  NÍVEL 4 — ORÇAMENTO vs REALIZADO
+//  Conceitos: medidas cruzando duas tabelas
+//  Importar também o arquivo: financas_orcamento.csv
+//  Relacionar: financas_orcamento[Mes] com dCalendario (via MesNum/Ano)
+// ─────────────────────────────────────────────────────────────
+
+// Orçamento de Receita
+Orcamento Receita =
+CALCULATE(
+    SUM(financas_orcamento[Orcamento]),
+    financas_orcamento[Categoria] = "Receita"
+)
+
+// Orçamento de Despesa
+Orcamento Despesa =
+CALCULATE(
+    SUM(financas_orcamento[Orcamento]),
+    financas_orcamento[Categoria] = "Despesa"
+)
+
+// Variação Receita vs Orçamento (valor absoluto)
+Variacao Receita vs Orcamento =
+[Total Receita] - [Orcamento Receita]
+
+// Variação Receita vs Orçamento (%)
+Variacao Receita Perc =
+DIVIDE([Variacao Receita vs Orcamento], [Orcamento Receita], 0) * 100
+
+// Variação Despesa vs Orçamento
+// Atenção: para despesa, valor POSITIVO significa que gastou MENOS que o planejado (positivo)
+Variacao Despesa vs Orcamento =
+[Orcamento Despesa] - [Total Despesa]
+
+// Status do Budget (texto dinâmico para KPI)
+// IF simples para sinalizar status — útil em cartões e tooltips
+Status Budget Receita =
+IF(
+    [Variacao Receita vs Orcamento] >= 0,
+    "✅ Acima do Orçamento",
+    "⚠️ Abaixo do Orçamento"
+)
+
+
+// ─────────────────────────────────────────────────────────────
+//  BÔNUS — Medidas de apresentação e formatação
+// ─────────────────────────────────────────────────────────────
+
+// Resultado formatado como texto (útil em tooltips)
+Resultado Texto =
+IF(
+    [Resultado Liquido] >= 0,
+    "Lucro de " & FORMAT([Resultado Liquido], "R$ #,##0.00"),
+    "Prejuízo de " & FORMAT(ABS([Resultado Liquido]), "R$ #,##0.00")
+)
+
+// Maior Despesa (categoria com mais gasto no contexto atual)
+// MAXX é um iterador: percorre cada linha de uma tabela e retorna o máximo
+Maior Despesa Categoria =
+MAXX(
+    FILTER(
+        SUMMARIZE(
+            financas_transacoes,
+            financas_transacoes[Categoria],
+            "TotalCat", [Total Despesa]
+        ),
+        [TotalCat] > 0
+    ),
+    [TotalCat]
+)

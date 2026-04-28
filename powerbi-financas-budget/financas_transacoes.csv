@@ -1,0 +1,134 @@
+ID_Transacao,Data,Categoria,Subcategoria,Tipo,Descricao,Valor,Centro_Custo,Departamento,Status
+1,2024-01-03,Receita,Vendas,Entrada,Venda Produto A,15000.00,CC-01,Comercial,Realizado
+2,2024-01-05,Despesa,Salários,Saída,Folha Janeiro,8500.00,CC-02,RH,Realizado
+3,2024-01-07,Despesa,Marketing,Saída,Campanha Digital,2200.00,CC-03,Marketing,Realizado
+4,2024-01-10,Receita,Serviços,Entrada,Consultoria Mensal,5000.00,CC-01,Comercial,Realizado
+5,2024-01-12,Despesa,Infraestrutura,Saída,Aluguel Escritório,3500.00,CC-04,Administrativo,Realizado
+6,2024-01-15,Despesa,TI,Saída,Licenças Software,1800.00,CC-05,TI,Realizado
+7,2024-01-18,Receita,Vendas,Entrada,Venda Produto B,9800.00,CC-01,Comercial,Realizado
+8,2024-01-20,Despesa,Salários,Saída,Benefícios,1200.00,CC-02,RH,Realizado
+9,2024-01-22,Despesa,Marketing,Saída,Evento Presencial,3100.00,CC-03,Marketing,Realizado
+10,2024-01-25,Receita,Outros,Entrada,Rendimento Aplicação,600.00,CC-06,Financeiro,Realizado
+11,2024-01-28,Despesa,TI,Saída,Manutenção Servidores,950.00,CC-05,TI,Realizado
+12,2024-01-30,Despesa,Administrativo,Saída,Material Escritório,430.00,CC-04,Administrativo,Realizado
+13,2024-02-02,Receita,Vendas,Entrada,Venda Produto A,17500.00,CC-01,Comercial,Realizado
+14,2024-02-05,Despesa,Salários,Saída,Folha Fevereiro,8500.00,CC-02,RH,Realizado
+15,2024-02-08,Despesa,Marketing,Saída,Anúncios Online,1500.00,CC-03,Marketing,Realizado
+16,2024-02-10,Receita,Serviços,Entrada,Projeto Especial,12000.00,CC-01,Comercial,Realizado
+17,2024-02-12,Despesa,Infraestrutura,Saída,Aluguel Escritório,3500.00,CC-04,Administrativo,Realizado
+18,2024-02-14,Despesa,TI,Saída,Upgrade Equipamentos,4200.00,CC-05,TI,Realizado
+19,2024-02-18,Receita,Vendas,Entrada,Venda Produto C,6700.00,CC-01,Comercial,Realizado
+20,2024-02-20,Despesa,Salários,Saída,Benefícios,1200.00,CC-02,RH,Realizado
+21,2024-02-22,Despesa,Administrativo,Saída,Contador,2000.00,CC-04,Administrativo,Realizado
+22,2024-02-25,Receita,Outros,Entrada,Devolução Fornecedor,800.00,CC-06,Financeiro,Realizado
+23,2024-02-28,Despesa,Marketing,Saída,Material Gráfico,700.00,CC-03,Marketing,Realizado
+24,2024-03-03,Receita,Vendas,Entrada,Venda Produto A,14000.00,CC-01,Comercial,Realizado
+25,2024-03-05,Despesa,Salários,Saída,Folha Março,8500.00,CC-02,RH,Realizado
+26,2024-03-07,Despesa,TI,Saída,Licenças Software,1800.00,CC-05,TI,Realizado
+27,2024-03-10,Receita,Serviços,Entrada,Consultoria Mensal,5000.00,CC-01,Comercial,Realizado
+28,2024-03-12,Despesa,Infraestrutura,Saída,Aluguel Escritório,3500.00,CC-04,Administrativo,Realizado
+29,2024-03-15,Despesa,Marketing,Saída,Campanha Digital,1900.00,CC-03,Marketing,Realizado
+30,2024-03-18,Receita,Vendas,Entrada,Venda Produto B,11200.00,CC-01,Comercial,Realizado
+31,2024-03-20,Despesa,Salários,Saída,Benefícios,1200.00,CC-02,RH,Realizado
+32,2024-03-22,Despesa,Administrativo,Saída,Viagem Negócios,2800.00,CC-04,Administrativo,Realizado
+33,2024-03-25,Receita,Outros,Entrada,Rendimento Aplicação,620.00,CC-06,Financeiro,Realizado
+34,2024-03-28,Despesa,TI,Saída,Suporte Técnico,600.00,CC-05,TI,Realizado
+35,2024-04-02,Receita,Vendas,Entrada,Venda Produto A,19000.00,CC-01,Comercial,Realizado
+36,2024-04-05,Despesa,Salários,Saída,Folha Abril,8500.00,CC-02,RH,Realizado
+37,2024-04-07,Despesa,Marketing,Saída,Influencer,3500.00,CC-03,Marketing,Realizado
+38,2024-04-10,Receita,Serviços,Entrada,Projeto Especial,8000.00,CC-01,Comercial,Realizado
+39,2024-04-12,Despesa,Infraestrutura,Saída,Aluguel Escritório,3500.00,CC-04,Administrativo,Realizado
+40,2024-04-15,Despesa,TI,Saída,Novo Servidor,7500.00,CC-05,TI,Realizado
+41,2024-04-18,Receita,Vendas,Entrada,Venda Produto C,8900.00,CC-01,Comercial,Realizado
+42,2024-04-20,Despesa,Salários,Saída,Benefícios,1200.00,CC-02,RH,Realizado
+43,2024-04-22,Despesa,Administrativo,Saída,Material Escritório,380.00,CC-04,Administrativo,Realizado
+44,2024-04-25,Receita,Outros,Entrada,Rendimento Aplicação,590.00,CC-06,Financeiro,Realizado
+45,2024-04-28,Despesa,Marketing,Saída,SEO,1200.00,CC-03,Marketing,Realizado
+46,2024-05-02,Receita,Vendas,Entrada,Venda Produto A,16500.00,CC-01,Comercial,Realizado
+47,2024-05-05,Despesa,Salários,Saída,Folha Maio,8500.00,CC-02,RH,Realizado
+48,2024-05-07,Despesa,Marketing,Saída,Campanha Digital,2500.00,CC-03,Marketing,Realizado
+49,2024-05-10,Receita,Serviços,Entrada,Consultoria Mensal,5000.00,CC-01,Comercial,Realizado
+50,2024-05-12,Despesa,Infraestrutura,Saída,Aluguel Escritório,3500.00,CC-04,Administrativo,Realizado
+51,2024-05-15,Despesa,TI,Saída,Licenças Software,1800.00,CC-05,TI,Realizado
+52,2024-05-18,Receita,Vendas,Entrada,Venda Produto B,13400.00,CC-01,Comercial,Realizado
+53,2024-05-20,Despesa,Salários,Saída,Benefícios,1200.00,CC-02,RH,Realizado
+54,2024-05-22,Despesa,Administrativo,Saída,Contador,2000.00,CC-04,Administrativo,Realizado
+55,2024-05-25,Receita,Outros,Entrada,Rendimento Aplicação,610.00,CC-06,Financeiro,Realizado
+56,2024-05-28,Despesa,TI,Saída,Treinamento Equipe,1500.00,CC-05,TI,Realizado
+57,2024-06-02,Receita,Vendas,Entrada,Venda Produto A,21000.00,CC-01,Comercial,Realizado
+58,2024-06-05,Despesa,Salários,Saída,Folha Junho,8500.00,CC-02,RH,Realizado
+59,2024-06-07,Despesa,Marketing,Saída,Evento Semestral,5500.00,CC-03,Marketing,Realizado
+60,2024-06-10,Receita,Serviços,Entrada,Projeto Especial,15000.00,CC-01,Comercial,Realizado
+61,2024-06-12,Despesa,Infraestrutura,Saída,Aluguel Escritório,3500.00,CC-04,Administrativo,Realizado
+62,2024-06-15,Despesa,TI,Saída,Licenças Software,1800.00,CC-05,TI,Realizado
+63,2024-06-18,Receita,Vendas,Entrada,Venda Produto C,10200.00,CC-01,Comercial,Realizado
+64,2024-06-20,Despesa,Salários,Saída,Benefícios,1200.00,CC-02,RH,Realizado
+65,2024-06-22,Despesa,Marketing,Saída,Campanha Digital,2100.00,CC-03,Marketing,Realizado
+66,2024-06-25,Receita,Outros,Entrada,Rendimento Aplicação,750.00,CC-06,Financeiro,Realizado
+67,2024-06-28,Despesa,Administrativo,Saída,Viagem Negócios,1900.00,CC-04,Administrativo,Realizado
+68,2024-07-02,Receita,Vendas,Entrada,Venda Produto A,18000.00,CC-01,Comercial,Realizado
+69,2024-07-05,Despesa,Salários,Saída,Folha Julho,8800.00,CC-02,RH,Realizado
+70,2024-07-07,Despesa,Marketing,Saída,Anúncios Online,2000.00,CC-03,Marketing,Realizado
+71,2024-07-10,Receita,Serviços,Entrada,Consultoria Mensal,5000.00,CC-01,Comercial,Realizado
+72,2024-07-12,Despesa,Infraestrutura,Saída,Aluguel Escritório,3500.00,CC-04,Administrativo,Realizado
+73,2024-07-15,Despesa,TI,Saída,Manutenção Servidores,1100.00,CC-05,TI,Realizado
+74,2024-07-18,Receita,Vendas,Entrada,Venda Produto B,12600.00,CC-01,Comercial,Realizado
+75,2024-07-20,Despesa,Salários,Saída,Benefícios,1200.00,CC-02,RH,Realizado
+76,2024-07-22,Despesa,Administrativo,Saída,Material Escritório,290.00,CC-04,Administrativo,Realizado
+77,2024-07-25,Receita,Outros,Entrada,Rendimento Aplicação,680.00,CC-06,Financeiro,Realizado
+78,2024-07-28,Despesa,Marketing,Saída,SEO,1200.00,CC-03,Marketing,Realizado
+79,2024-08-02,Receita,Vendas,Entrada,Venda Produto A,17200.00,CC-01,Comercial,Realizado
+80,2024-08-05,Despesa,Salários,Saída,Folha Agosto,8800.00,CC-02,RH,Realizado
+81,2024-08-07,Despesa,Marketing,Saída,Campanha Digital,2300.00,CC-03,Marketing,Realizado
+82,2024-08-10,Receita,Serviços,Entrada,Projeto Especial,9500.00,CC-01,Comercial,Realizado
+83,2024-08-12,Despesa,Infraestrutura,Saída,Aluguel Escritório,3500.00,CC-04,Administrativo,Realizado
+84,2024-08-15,Despesa,TI,Saída,Licenças Software,1800.00,CC-05,TI,Realizado
+85,2024-08-18,Receita,Vendas,Entrada,Venda Produto C,7800.00,CC-01,Comercial,Realizado
+86,2024-08-20,Despesa,Salários,Saída,Benefícios,1200.00,CC-02,RH,Realizado
+87,2024-08-22,Despesa,Administrativo,Saída,Contador,2000.00,CC-04,Administrativo,Realizado
+88,2024-08-25,Receita,Outros,Entrada,Rendimento Aplicação,720.00,CC-06,Financeiro,Realizado
+89,2024-08-28,Despesa,TI,Saída,Suporte Técnico,450.00,CC-05,TI,Realizado
+90,2024-09-02,Receita,Vendas,Entrada,Venda Produto A,22000.00,CC-01,Comercial,Realizado
+91,2024-09-05,Despesa,Salários,Saída,Folha Setembro,8800.00,CC-02,RH,Realizado
+92,2024-09-07,Despesa,Marketing,Saída,Campanha Digital,3200.00,CC-03,Marketing,Realizado
+93,2024-09-10,Receita,Serviços,Entrada,Consultoria Mensal,5000.00,CC-01,Comercial,Realizado
+94,2024-09-12,Despesa,Infraestrutura,Saída,Aluguel Escritório,3500.00,CC-04,Administrativo,Realizado
+95,2024-09-15,Despesa,TI,Saída,Upgrade Equipamentos,3800.00,CC-05,TI,Realizado
+96,2024-09-18,Receita,Vendas,Entrada,Venda Produto B,15300.00,CC-01,Comercial,Realizado
+97,2024-09-20,Despesa,Salários,Saída,Benefícios,1200.00,CC-02,RH,Realizado
+98,2024-09-22,Despesa,Administrativo,Saída,Viagem Negócios,2200.00,CC-04,Administrativo,Realizado
+99,2024-09-25,Receita,Outros,Entrada,Rendimento Aplicação,710.00,CC-06,Financeiro,Realizado
+100,2024-09-28,Despesa,Marketing,Saída,Influencer,2800.00,CC-03,Marketing,Realizado
+101,2024-10-02,Receita,Vendas,Entrada,Venda Produto A,24000.00,CC-01,Comercial,Realizado
+102,2024-10-05,Despesa,Salários,Saída,Folha Outubro,8800.00,CC-02,RH,Realizado
+103,2024-10-07,Despesa,Marketing,Saída,Campanha Digital,2700.00,CC-03,Marketing,Realizado
+104,2024-10-10,Receita,Serviços,Entrada,Projeto Especial,11000.00,CC-01,Comercial,Realizado
+105,2024-10-12,Despesa,Infraestrutura,Saída,Aluguel Escritório,3500.00,CC-04,Administrativo,Realizado
+106,2024-10-15,Despesa,TI,Saída,Licenças Software,1800.00,CC-05,TI,Realizado
+107,2024-10-18,Receita,Vendas,Entrada,Venda Produto C,9100.00,CC-01,Comercial,Realizado
+108,2024-10-20,Despesa,Salários,Saída,Benefícios,1200.00,CC-02,RH,Realizado
+109,2024-10-22,Despesa,Administrativo,Saída,Material Escritório,510.00,CC-04,Administrativo,Realizado
+110,2024-10-25,Receita,Outros,Entrada,Rendimento Aplicação,730.00,CC-06,Financeiro,Realizado
+111,2024-10-28,Despesa,TI,Saída,Manutenção Servidores,870.00,CC-05,TI,Realizado
+112,2024-11-02,Receita,Vendas,Entrada,Venda Produto A,26500.00,CC-01,Comercial,Realizado
+113,2024-11-05,Despesa,Salários,Saída,Folha Novembro,8800.00,CC-02,RH,Realizado
+114,2024-11-07,Despesa,Marketing,Saída,Black Friday,8000.00,CC-03,Marketing,Realizado
+115,2024-11-10,Receita,Serviços,Entrada,Consultoria Mensal,5000.00,CC-01,Comercial,Realizado
+116,2024-11-12,Despesa,Infraestrutura,Saída,Aluguel Escritório,3500.00,CC-04,Administrativo,Realizado
+117,2024-11-15,Despesa,TI,Saída,Licenças Software,1800.00,CC-05,TI,Realizado
+118,2024-11-18,Receita,Vendas,Entrada,Venda Produto B,19800.00,CC-01,Comercial,Realizado
+119,2024-11-20,Despesa,Salários,Saída,Benefícios,1200.00,CC-02,RH,Realizado
+120,2024-11-22,Despesa,Administrativo,Saída,Contador,2000.00,CC-04,Administrativo,Realizado
+121,2024-11-25,Receita,Outros,Entrada,Rendimento Aplicação,780.00,CC-06,Financeiro,Realizado
+122,2024-11-28,Despesa,Marketing,Saída,Campanha Natal,4500.00,CC-03,Marketing,Realizado
+123,2024-12-02,Receita,Vendas,Entrada,Venda Produto A,31000.00,CC-01,Comercial,Realizado
+124,2024-12-05,Despesa,Salários,Saída,Folha Dezembro,8800.00,CC-02,RH,Realizado
+125,2024-12-07,Despesa,Marketing,Saída,Campanha Natal,6000.00,CC-03,Marketing,Realizado
+126,2024-12-10,Receita,Serviços,Entrada,Projeto Especial,18000.00,CC-01,Comercial,Realizado
+127,2024-12-12,Despesa,Infraestrutura,Saída,Aluguel Escritório,3500.00,CC-04,Administrativo,Realizado
+128,2024-12-15,Despesa,TI,Saída,Licenças Anuais,5400.00,CC-05,TI,Realizado
+129,2024-12-18,Receita,Vendas,Entrada,Venda Produto C,14500.00,CC-01,Comercial,Realizado
+130,2024-12-20,Despesa,Salários,Saída,13º Salário,8800.00,CC-02,RH,Realizado
+131,2024-12-22,Despesa,Salários,Saída,Benefícios,1200.00,CC-02,RH,Realizado
+132,2024-12-26,Receita,Outros,Entrada,Rendimento Aplicação,850.00,CC-06,Financeiro,Realizado
+133,2024-12-28,Despesa,Administrativo,Saída,Confraternização,3200.00,CC-04,Administrativo,Realizado
